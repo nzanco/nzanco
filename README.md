@@ -60,18 +60,29 @@ Piloted with the autumn 2026 cohort.
 
 ---
 
-#### Multi-tenant platform for beauty businesses — in development
-private repository · solo · 320+ commits
+#### Multi-tenant booking platform for beauty businesses — in development
+private repository · solo · 320+ commits · not yet deployed
 
-The successor to XStudio: one platform serving many businesses, each with its own
-admin panel, calendar, client records and a public site with online booking, routed
-per business by subdomain.
+Each business gets its own admin panel, calendar, staff and service setup, client
+records and a themed public website with online booking. Clients book as guests, get a
+confirmation email and manage their appointment through a private link. German and
+English throughout, with a focus on tenant isolation and booking integrity.
 
-- Command/action layer tested against a real database; separate security,
-  concurrency/load and browser suites; unit tests run under four server time zones
-- Background worker for scheduled ticks; per-worktree databases for parallel development
+- **Tenant isolation in the database:** every business table carries a business ID with
+  PostgreSQL row-level security, and all queries run through one tenant transaction helper
+- **Booking engine that cannot double-book:** availability is computed from staff
+  schedules, locations, resources and processing time; appointments change only through
+  booking commands
+- **Host-based routing:** one app serves the admin (`app.`) and a themed site per
+  business (`<slug>.`), with role-based access for five roles
+- **One action wrapper for every mutation:** Zod validation, permission check, tenant
+  transaction and audit entry
+- **Strict time and money:** Temporal with per-location time zones and an injected
+  clock; prices in integer minor units
+- About **4,000 automated tests** (unit, integration, database, security) plus
+  Playwright browser journeys
 
-`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Better Auth` `Playwright` `Docker`
+`Next.js` `React 19` `TypeScript` `PostgreSQL` `Drizzle` `Better Auth` `next-intl` `Zod` `Playwright` `Docker`
 
 ---
 
