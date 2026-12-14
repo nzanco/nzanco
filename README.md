@@ -118,4 +118,4 @@ Alongside my studies I completed **1.425 teaching units** at Tel-Ran.de Berlin i
 programming fundamentals, Java/Web/Mobile development, and **QA / test automation**
 (Selenium WebDriver, PageObject, JUnit & TestNG, Maven, Jenkins, Jira).
 
-📍 Berlin, Germany · 💼 open to Werkstudent roles
+📍 Berlin, Germany
