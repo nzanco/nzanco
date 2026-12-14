@@ -27,8 +27,8 @@ A production booking system, built end to end:
 
 ---
 
-#### ruplatform — directory of Russian-speaking service providers in Germany
-**[ru-platform.vercel.app](https://ru-platform.vercel.app)** · with [@alexzanco](https://github.com/alexzanco)
+#### Gorodex — directory of Russian-speaking service providers in Germany
+**[gorodex.de](https://gorodex.de)** · live in production · with [@alexzanco](https://github.com/alexzanco) · 287 of my own commits
 
 Berlin-first, SEO-driven directory of lawyers, doctors and tax advisors, with a
 provider self-serve onboarding pipeline and an editorial blog/content system.
@@ -44,7 +44,7 @@ provider self-serve onboarding pipeline and an editorial blog/content system.
 ---
 
 #### Neuronka — learning platform for the coding school I co-run
-**[neuronka.de](https://www.neuronka.de)** · [platform](https://neuronka-platform-web.vercel.app) · with [@alexzanco](https://github.com/alexzanco)
+**[neuronka.de](https://www.neuronka.de)** · [platform](https://neuronka-platform-web.vercel.app) · with [@alexzanco](https://github.com/alexzanco) · 157 of my own commits
 
 A browser-based lesson runner and homework surface replacing the printed worksheet.
 Piloted with the autumn 2026 cohort.
@@ -60,8 +60,23 @@ Piloted with the autumn 2026 cohort.
 
 ---
 
+#### Multi-tenant platform for beauty businesses — in development
+private repository · solo · 320+ commits
+
+The successor to XStudio: one platform serving many businesses, each with its own
+admin panel, calendar, client records and a public site with online booking, routed
+per business by subdomain.
+
+- Command/action layer tested against a real database; separate security,
+  concurrency/load and browser suites; unit tests run under four server time zones
+- Background worker for scheduled ticks; per-worktree databases for parallel development
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Better Auth` `Playwright` `Docker`
+
+---
+
 #### C&L Facility Management — client website
-**[cl-fm-website2.vercel.app](https://cl-fm-website2.vercel.app)** · solo project · 153 commits
+**[cl-fm-website2.vercel.app](https://cl-fm-website2.vercel.app)** · solo project · 189 commits
 
 Bilingual (DE/EN) marketing site for a facility management company serving
 Berlin and Brandenburg — custom design, SEO, and contact/enquiry forms.
@@ -72,8 +87,8 @@ Berlin and Brandenburg — custom design, SEO, and contact/enquiry forms.
 
 ### A note on my repositories
 
-Most of my work lives in **private client repositories** — roughly **1.100 commits**
-and **46 reviewed pull requests** in 2026. The code isn't public because it belongs to
+Most of my work lives in **private client repositories**, worked through pull requests
+with written descriptions. The code isn't public because it belongs to
 running businesses, but I'm glad to walk through any of it, or through specific pull
 requests, on request.
 
